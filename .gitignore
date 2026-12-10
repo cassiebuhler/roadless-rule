@@ -4,6 +4,11 @@
 .ipynb_checkpoints/
 .vscode/
 
+# AI coding-tool configuration (personal, not app content)
+.mcp.json
+.roo/
+CLAUDE.md
+
 # No spatial data in this repo — layers are served from the public STAC catalog
 # (s3-west.nrp-nautilus.io/public-data/stac/catalog.json). Source extracts and
 # derived tiles belong in object storage, not in git.
