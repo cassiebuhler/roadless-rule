@@ -1,0 +1,511 @@
+{
+ "generated": "2026-12-10T20:49:00.642Z",
+ "catalog": "https://s3-west.nrp-nautilus.io/public-data/stac/catalog.json",
+ "datasets": [
+  {
+   "id": "usfs/roadless-areas-2001",
+   "prefixes": [
+    "s3://public-usfs/roadless-areas-2001/hex",
+    "s3://public-usfs/roadless-areas-2001.parquet",
+    "https://s3-west.nrp-nautilus.io/public-usfs/roadless-areas-2001.pmtiles"
+   ],
+   "stac": {
+    "id": "usfs/roadless-areas-2001",
+    "title": "Inventoried Roadless Areas (2001 Roadless Rule) — national",
+    "license": "public-domain",
+    "providers": [
+     {
+      "name": "USDA Forest Service, Geospatial Service and Technology Center",
+      "roles": [
+       "producer",
+       "licensor"
+      ],
+      "url": "https://www.fs.usda.gov/managing-land/planning/roadless"
+     },
+     {
+      "name": "Boettiger Lab / cirrus",
+      "roles": [
+       "processor",
+       "host"
+      ],
+      "url": "https://s3-west.nrp-nautilus.io/public-usfs/"
+     }
+    ],
+    "sci:citation": "USDA Forest Service, Geospatial Service and Technology Center. (2023). Roadless Areas: 2001 Roadless Rule (S_USA.RoadlessArea_2001) [Data set]. USDA Forest Service Enterprise Data Warehouse. https://data.fs.usda.gov/geodata/edw/datasets.php",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-usfs/roadless-areas-2001/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-works",
+      "type": "text/html",
+      "title": "US Government work — public domain"
+     }
+    ]
+   }
+  },
+  {
+   "id": "usfs/nfs-surface-ownership",
+   "prefixes": [
+    "s3://public-usfs/nfs-surface-ownership/hex"
+   ],
+   "stac": {
+    "id": "usfs/nfs-surface-ownership",
+    "title": "National Forest System Surface Ownership — national",
+    "license": "public-domain",
+    "providers": [
+     {
+      "name": "USDA Forest Service, Enterprise Data Warehouse",
+      "roles": [
+       "producer",
+       "licensor"
+      ],
+      "url": "https://data.fs.usda.gov/geodata/edw/datasets.php"
+     },
+     {
+      "name": "Boettiger Lab / cirrus",
+      "roles": [
+       "processor",
+       "host"
+      ],
+      "url": "https://s3-west.nrp-nautilus.io/public-usfs/"
+     }
+    ],
+    "sci:citation": "USDA Forest Service, Automated Lands Program. (2025). Surface Ownership Parcels, detailed (S_USA.SurfaceOwnership) [Data set]. USDA Forest Service Enterprise Data Warehouse. https://data.fs.usda.gov/geodata/edw/datasets.php",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-usfs/nfs-surface-ownership/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-works",
+      "type": "text/html",
+      "title": "US Government work — public domain"
+     }
+    ]
+   }
+  },
+  {
+   "id": "padus/padus-4-1/combined",
+   "prefixes": [
+    "s3://public-padus/padus-4-1/combined/hex"
+   ],
+   "stac": {
+    "id": "padus/padus-4-1/combined",
+    "title": "PAD-US 4.1 Combined - All Protection Types",
+    "license": "public-domain",
+    "providers": [
+     {
+      "name": "USGS Gap Analysis Project",
+      "roles": [
+       "producer",
+       "licensor"
+      ],
+      "url": "https://www.usgs.gov/programs/gap-analysis-project"
+     },
+     {
+      "name": "Boettiger Lab",
+      "roles": [
+       "processor",
+       "host"
+      ],
+      "url": "https://github.com/boettiger-lab"
+     }
+    ],
+    "sci:citation": "U.S. Geological Survey (USGS) Gap Analysis Project (GAP), 2024, Protected Areas Database of the United States (PAD-US) 4.1: U.S. Geological Survey data release, https://doi.org/10.5066/P96WBCHS.",
+    "sci:doi": "10.5066/P96WBCHS",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-padus/padus-4-1/combined/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "cite-as",
+      "href": "https://doi.org/10.5066/P96WBCHS",
+      "title": "PAD-US 4.1 DOI"
+     },
+     {
+      "rel": "about",
+      "href": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+      "title": "PAD-US Data Overview"
+     },
+     {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-works",
+      "title": "U.S. Government Works"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fire/whp-2023-classified-conus",
+   "prefixes": [
+    "s3://public-fire/whp-2023-classified-conus/hex"
+   ],
+   "stac": {
+    "id": "fire/whp-2023-classified-conus",
+    "title": "Wildfire Hazard Potential 2023 — classified, CONUS",
+    "license": "public-domain",
+    "providers": [
+     {
+      "name": "Gregory K. Dillon, USDA Forest Service Rocky Mountain Research Station, Fire Sciences Laboratory",
+      "roles": [
+       "producer",
+       "licensor"
+      ],
+      "url": "https://research.fs.usda.gov/firelab/products/dataandtools/wildfire-hazard-potential"
+     },
+     {
+      "name": "USDA Forest Service Research Data Archive",
+      "roles": [
+       "licensor"
+      ],
+      "url": "https://www.fs.usda.gov/rds/archive/products/RDS-2015-0047-4"
+     },
+     {
+      "name": "Boettiger Lab / cirrus",
+      "roles": [
+       "processor",
+       "host"
+      ],
+      "url": "https://s3-west.nrp-nautilus.io/public-fire/"
+     }
+    ],
+    "sci:citation": "Dillon, Gregory K. 2023. Wildfire Hazard Potential for the United States (270-m), version 2023. 4th Edition. Updated 17 July 2024. Fort Collins, CO: Forest Service Research Data Archive. https://doi.org/10.2737/RDS-2015-0047-4",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-fire/whp-2023-classified-conus/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-works",
+      "type": "text/html",
+      "title": "US Government work — public domain"
+     },
+     {
+      "rel": "cite-as",
+      "href": "https://doi.org/10.2737/RDS-2015-0047-4",
+      "title": "Dillon, G.K. 2023. Wildfire Hazard Potential for the United States (270-m), version 2023. 4th Edition. Fort Collins, CO: Forest Service Research Data Archive."
+     },
+     {
+      "rel": "about",
+      "href": "https://research.fs.usda.gov/firelab/products/dataandtools/wildfire-hazard-potential",
+      "type": "text/html",
+      "title": "Wildfire Hazard Potential product page"
+     }
+    ]
+   }
+  },
+  {
+   "id": "usfs/ira-road-proximity",
+   "prefixes": [
+    "s3://public-usfs/ira-road-proximity.parquet"
+   ],
+   "stac": {
+    "id": "usfs/ira-road-proximity",
+    "title": "Roadless Area road-proximity acreage by distance, road stratum and denominator",
+    "license": "public-domain",
+    "providers": [
+     {
+      "name": "USDA Forest Service",
+      "roles": [
+       "licensor"
+      ],
+      "url": "https://data.fs.usda.gov/geodata/edw/datasets.php"
+     },
+     {
+      "name": "Boettiger Lab / cirrus",
+      "roles": [
+       "producer",
+       "processor",
+       "host"
+      ],
+      "url": "https://s3-west.nrp-nautilus.io/public-usfs/"
+     }
+    ],
+    "sci:citation": "Boettiger Lab. (2026). Roadless Area road-proximity acreage by distance, road stratum and denominator [Data set]. https://s3-west.nrp-nautilus.io/public-usfs/ira-road-proximity/stac-collection.json",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-usfs/ira-road-proximity/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-works",
+      "type": "text/html",
+      "title": "US Government work — public domain"
+     }
+    ]
+   }
+  },
+  {
+   "id": "facts/common-attributes-2026-06",
+   "prefixes": [
+    "s3://public-facts/common-attributes-2026-06/hex"
+   ],
+   "stac": {
+    "id": "facts/common-attributes-2026-06",
+    "title": "USFS FACTS Common Attributes (National, 2026-06)",
+    "license": "public-domain",
+    "providers": [
+     {
+      "name": "USDA Forest Service",
+      "roles": [
+       "producer",
+       "licensor"
+      ],
+      "url": "https://data.fs.usda.gov/geodata/edw/datasets.php?xmlKeyword=FACTS"
+     },
+     {
+      "name": "Boettiger Lab / cirrus",
+      "roles": [
+       "processor",
+       "host"
+      ],
+      "url": "https://s3-west.nrp-nautilus.io/public-facts/"
+     }
+    ],
+    "sci:citation": "USDA Forest Service. (2026). FACTS Common Attributes, Regions 01-10 (Actv_CommonAttribute_PL) [Data set]. USDA Forest Service Enterprise Data Warehouse. https://data.fs.usda.gov/geodata/edw/datasets.php?xmlKeyword=FACTS",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-facts/common-attributes-2026-06/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-works",
+      "type": "text/html",
+      "title": "US Government work — public domain"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fire/wrc-2-pa-buildingcount-conus",
+   "prefixes": [
+    "s3://public-fire/wrc-2-pa-buildingcount-conus/hex"
+   ],
+   "stac": {
+    "id": "fire/wrc-2-pa-buildingcount-conus",
+    "title": "Wildfire Risk to Communities v2 populated areas: Building Count (CONUS, 30 m)",
+    "license": "public-domain",
+    "providers": [
+     {
+      "name": "USDA Forest Service, Rocky Mountain Research Station, Fire Modeling Institute",
+      "roles": [
+       "producer",
+       "licensor"
+      ],
+      "url": "https://www.fs.usda.gov/rds/archive/catalog/RDS-2020-0060-2"
+     },
+     {
+      "name": "USDA Forest Service Research Data Archive",
+      "url": "https://doi.org/10.2737/RDS-2020-0060-2"
+     },
+     {
+      "name": "Boettiger Lab",
+      "roles": [
+       "processor",
+       "host"
+      ],
+      "url": "https://github.com/boettiger-lab/data-workflows"
+     }
+    ],
+    "sci:citation": "Scott, Joe H.; Brough, April M.; Gilbertson-Day, Julie W.; Dillon, Gregory K.; Moran, Christopher. 2024. Wildfire Risk to Communities: Spatial datasets of wildfire risk for populated areas in the United States, 2nd Edition. Fort Collins, CO: Forest Service Research Data Archive. https://doi.org/10.2737/RDS-2020-0060-2. Accessed 2026-09-16.",
+    "sci:doi": "10.2737/RDS-2020-0060-2",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-fire/wrc-2-pa-buildingcount-conus/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "license",
+      "href": "https://www.fs.usda.gov/rds/archive/catalog/RDS-2020-0060-2",
+      "type": "text/html",
+      "title": "US Government work, public domain -- see the archive's use constraints"
+     },
+     {
+      "rel": "about",
+      "href": "https://www.fs.usda.gov/rds/archive/catalog/RDS-2020-0060-2",
+      "type": "text/html"
+     },
+     {
+      "rel": "cite-as",
+      "href": "https://doi.org/10.2737/RDS-2020-0060-2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "wui",
+   "prefixes": [
+    "s3://public-wui/wui-2020/hex"
+   ],
+   "stac": {
+    "id": "wui",
+    "title": "SILVIS Wildland-Urban Interface (WUI) 1990–2020 v4",
+    "license": "other",
+    "providers": [
+     {
+      "name": "SILVIS Lab, University of Wisconsin–Madison",
+      "roles": [
+       "producer",
+       "licensor"
+      ],
+      "url": "https://silvis.forest.wisc.edu/data/wui-change/"
+     },
+     {
+      "name": "Boettiger Lab",
+      "roles": [
+       "processor",
+       "host"
+      ],
+      "url": "https://s3-west.nrp-nautilus.io/public-wui/"
+     }
+    ],
+    "sci:citation": "Radeloff, Volker C.; Helmers, David P.; Mockrin, Miranda H.; Carlson, Amanda R.; Hawbaker, Todd J.; Martinuzzi, Sebastián. 2023. The 1990-2020 wildland-urban interface of the conterminous United States - geospatial data. 4th Edition. Fort Collins, CO: Forest Service Research Data Archive. https://doi.org/10.2737/RDS-2015-0012-4",
+    "sci:doi": "10.2737/RDS-2015-0012-4",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-wui/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "license",
+      "href": "https://geoserver.silvis.forest.wisc.edu/geodata/wui_change_2020_v4/CONUS_WUI_block_1990_2020_change_v4_FGDC_MetadataUpdate.xml",
+      "type": "application/xml",
+      "title": "SILVIS WUI v4 metadata: use constraints 'None'"
+     },
+     {
+      "rel": "license",
+      "href": "https://doi.org/10.2737/RDS-2015-0012-4",
+      "type": "text/html",
+      "title": "Forest Service Research Data Archive: usable without additional permissions or fees"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fire/fpa-fod-1992-2024",
+   "prefixes": [
+    "s3://public-fire/fpa-fod-1992-2024/hex"
+   ],
+   "stac": {
+    "id": "fire/fpa-fod-1992-2024",
+    "title": "FPA FOD: US wildfire ignition points, 1992-2024 (7th edition)",
+    "license": "public-domain",
+    "providers": [
+     {
+      "name": "USDA Forest Service, Rocky Mountain Research Station",
+      "roles": [
+       "producer",
+       "licensor"
+      ],
+      "url": "https://www.fs.usda.gov/rds/archive/products/RDS-2013-0009.7"
+     },
+     {
+      "name": "Karen C. Short",
+      "roles": [
+       "producer"
+      ],
+      "url": "https://orcid.org/0000-0002-3383-0460"
+     },
+     {
+      "name": "Boettiger Lab / cirrus",
+      "roles": [
+       "processor",
+       "host"
+      ],
+      "url": "https://s3-west.nrp-nautilus.io/public-fire/"
+     }
+    ],
+    "sci:citation": "Short, Karen C. 2026. Spatial wildfire occurrence data for the United States, 1992-2024 [FPA_FOD_20260615], 7th Edition. Fort Collins, CO: Forest Service Research Data Archive. https://doi.org/10.2737/RDS-2013-0009.7 (accessed 2026-08-25).",
+    "sci:doi": "10.2737/RDS-2013-0009.7",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-fire/fpa-fod-1992-2024/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-works",
+      "type": "text/html",
+      "title": "US Government work -- public domain"
+     },
+     {
+      "rel": "about",
+      "href": "https://doi.org/10.2737/RDS-2013-0009.7",
+      "type": "text/html",
+      "title": "FPA FOD 7th edition -- Forest Service Research Data Archive"
+     },
+     {
+      "rel": "cite-as",
+      "href": "https://doi.org/10.2737/RDS-2013-0009.7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "landfire/landfire-2024-vcc",
+   "prefixes": [
+    "s3://public-landfire/landfire-2024-vcc/hex"
+   ],
+   "stac": {
+    "id": "landfire/landfire-2024-vcc",
+    "title": "LANDFIRE 2024 Vegetation Condition Class (CONUS, 30 m)",
+    "license": "public-domain",
+    "providers": [
+     {
+      "name": "LANDFIRE (USGS EROS and USDA Forest Service)",
+      "roles": [
+       "producer",
+       "licensor"
+      ],
+      "url": "https://landfire.gov"
+     },
+     {
+      "name": "Boettiger Lab (cng-datasets H3 processing)",
+      "roles": [
+       "processor",
+       "host"
+      ],
+      "url": "https://s3-west.nrp-nautilus.io/public-landfire/landfire-2024-vcc/"
+     }
+    ],
+    "sci:citation": "LANDFIRE, 2026, Vegetation Condition Class Layer, LANDFIRE 2024 (2.5.0), U.S. Department of the Interior, Geological Survey, and U.S. Department of Agriculture, Forest Service. Accessed 2026-08-25 at https://landfire.gov/data/FullExtentDownloads.",
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://s3-west.nrp-nautilus.io/public-landfire/landfire-2024-vcc/collection.json",
+      "type": "application/json"
+     },
+     {
+      "rel": "about",
+      "href": "https://landfire.gov/data/FullExtentDownloads",
+      "type": "text/html",
+      "title": "LANDFIRE full-extent downloads (product landing page)"
+     },
+     {
+      "rel": "license",
+      "href": "https://landfire.gov/data/citation",
+      "type": "text/html",
+      "title": "LANDFIRE data citation and use"
+     }
+    ]
+   }
+  }
+ ]
+}

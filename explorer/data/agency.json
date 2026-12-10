@@ -1,0 +1,17 @@
+{
+    "_sources": {
+        "bases.all": "91 FR 53827: 58.5 million acres",
+        "bases.rule": "DEIS Vol I p. 30: 44,700,000 acres outside Idaho and Colorado (press release: 'more than 44 million')",
+        "bases.nfs": "DEIS Vol I p. 30 fn. 9: 44,300,000 acres on National Forest System lands",
+        "bases.pae": "DEIS Vol I Table 12: potentially affected environment, 40,049,537 acres",
+        "bases.west10": "Press release 2026-08-18: 'More than 95%' in 10 Western states",
+        "hazard.*": "DEIS Vol I Table 22: 11,479,564 acres high or very high WHP; 41.8% of the PAE excluding Alaska, 28.7% including it",
+        "roads.pae_half_*": "91 FR 53827 and DEIS Vol I p. 41: 11.3 million acres, 28.3% of the PAE, within 0.5 mile",
+        "roads.rule_*": "Economic Analysis: 13.3 million acres (30.8%) within 0.5 mile and 22.3 million (51.5%) within 1 mile, rule-affected base",
+        "treatments.share": "Press release and DEIS Vol I p. 94: about 5% of the PAE, FY2014-2024"
+    },
+    "bases": { "all": 58500000, "rule": 44700000, "nfs": 44300000, "pae": 40049537, "west10": 0.95 },
+    "hazard": { "hv_acres": 11479564, "share_pae_noak": 0.418, "share_pae_all": 0.287 },
+    "roads": { "pae_half_acres": 11300000, "pae_half_share": 0.283, "rule_half_acres": 13300000, "rule_half_share": 0.308, "rule_mile_acres": 22300000, "rule_mile_share": 0.515 },
+    "treatments": { "share": 0.05 }
+}

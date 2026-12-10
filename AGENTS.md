@@ -15,10 +15,27 @@ tools load from CDN; this repo holds configuration only. Do not add or edit Java
 | `index.html` | Page shell; pins the GLEN release |
 | `docs.html` | About page served at `/docs.html` |
 | `DATA-SOURCES.md` | Provenance and caveats for every layer |
+| `explorer/` | No-LLM explorer on [glen-charts](https://github.com/SchmidtDSE/glen-charts), served at `/explorer/` |
 | `k8s/` | Kubernetes manifests |
 
 GLEN documentation, including the full `layers-input.json` reference:
 <https://schmidtdse.github.io/glen/>. If anything here conflicts with it, the GLEN docs win.
+
+## The explorer (`explorer/`)
+
+A second app, with no LLM: fixed SQL per section over the same catalog, precomputed into
+`explorer/data/`. It loads glen-charts from the CDN like GLEN, so the JavaScript rule above holds
+for it too; its `index.html` only calls `createExplorer()`. Read `explorer/README.md` before
+changing it. In short:
+
+- Edit a query's one-area file (`<name>.sql`), then run `python3 explorer/scripts/make_all_sql.py`
+  to regenerate its `-all.sql`. Never edit an `-all.sql` by hand.
+- After changing SQL, re-run the glen-charts precompute (`statewide`, `results`), or the page
+  serves stale numbers for every precomputed area.
+- The USDA figures each headline is checked against are in `explorer/data/agency.json`, each
+  with its source. They show on the all-roadless-areas view only.
+- The same base rules apply as everywhere here: name the base for every share, and never total
+  `h3_cell_area()` for acres.
 
 ## The system prompt
 
