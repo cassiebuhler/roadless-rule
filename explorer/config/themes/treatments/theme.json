@@ -1,0 +1,71 @@
+{
+    "label": "Claim: 5% treated since 2014",
+    "color": "#9a5b13",
+    "blurb": "USDA: \"only 5% of those areas have received hazardous fuels reduction treatments since 2014.\" The DEIS never says which activity codes it counted, or whether land treated twice counts twice.",
+    "method": "FACTS Common Attributes (June 2026 extract), completed records (DATE_COMPLETED set), fiscal years 2014–2024, as in DEIS Vol I p. 94, over the PAE. Footprint counts each acre once; summed counts each record's acres, so repeat treatments add up. Code sets: FUELS_KEYPOINT_AREA 3 (primary fuels reduction); 3 or 6 (adds secondary fuels reduction, which takes in commercial and precommercial thinning); plus FACTS codes 1117 and 1118 (wildfire recorded as an activity); every completed activity. Records without geometry (about 17% of FACTS) cannot be placed and are left out, by the agency as well. The DEIS also cites 1.8 million acres of hazardous fuels treatment, and Healey (2020), who found the 2001 rule did not meaningfully constrain fuel treatments.",
+    "queries": {
+        "treatments": {
+            "file": "treatments.sql",
+            "all": "treatments-all.sql"
+        }
+    },
+    "headlines": [
+        {
+            "query": "treatments",
+            "row": {
+                "code_set": "fuels"
+            },
+            "field": "footprint_share",
+            "label": "Fuels reduction, footprint",
+            "format": "pct",
+            "reference": "treatments.share",
+            "note": "Primary and secondary fuels reduction; each acre counted once"
+        },
+        {
+            "query": "treatments",
+            "row": {
+                "code_set": "fuels"
+            },
+            "field": "summed_share",
+            "label": "Fuels reduction, records summed",
+            "format": "pct",
+            "reference": "treatments.share",
+            "note": "Same records; an acre treated twice counts twice"
+        },
+        {
+            "query": "treatments",
+            "row": {
+                "code_set": "fuels"
+            },
+            "field": "footprint_acres",
+            "label": "PAE acres with a fuels treatment",
+            "format": "acres",
+            "compare": false
+        }
+    ],
+    "charts": [
+        {
+            "type": "bar",
+            "title": "Share of the PAE treated, FY2014–2024",
+            "subtitle": "USDA: about 5%. Four code sets, counted two ways.",
+            "query": "treatments",
+            "category": "label",
+            "format": "pct",
+            "label_width": 230,
+            "label_lines": 2,
+            "series": [
+                {
+                    "field": "footprint_share",
+                    "label": "Footprint (each acre once)",
+                    "color": "#9a5b13"
+                },
+                {
+                    "field": "summed_share",
+                    "label": "Records summed",
+                    "color": "#d9a05b"
+                }
+            ],
+            "wide": true
+        }
+    ]
+}

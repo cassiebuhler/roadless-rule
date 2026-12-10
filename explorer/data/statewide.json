@@ -1,0 +1,566 @@
+{
+ "generated": "2026-12-10T20:52:23.327Z",
+ "results": {
+  "bases": {
+   "bases": [
+    {
+     "id": "area",
+     "all_acres": 58419694.38236711,
+     "idco_acres": 13718692.129349656,
+     "rule_acres": 44701002.25304275,
+     "nfs_acres": 44252599.42489558,
+     "pae_acres": 39963991.42948047,
+     "west10_share_rule": 0.9560710384782045,
+     "west10_share_all": 0.7315569534712014,
+     "ak_share_rule": 0.3306118398872696
+    }
+   ],
+   "states": [
+    {
+     "id": "area",
+     "state": "AK",
+     "rule_acres": 14778680.599731386,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "ID",
+     "rule_acres": 0,
+     "idco_acres": 9285370.462219276
+    },
+    {
+     "id": "area",
+     "state": "MT",
+     "rule_acres": 6395400.823264937,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "CO",
+     "rule_acres": 0,
+     "idco_acres": 4433321.667125771
+    },
+    {
+     "id": "area",
+     "state": "CA",
+     "rule_acres": 4416155.263355175,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "UT",
+     "rule_acres": 4013534.616138745,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "WY",
+     "rule_acres": 3243956.3711007927,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "NV",
+     "rule_acres": 3186210.948371412,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "WA",
+     "rule_acres": 2014831.0712616118,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "OR",
+     "rule_acres": 1965058.7510308393,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "NM",
+     "rule_acres": 1549249.5663013463,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "AZ",
+     "rule_acres": 1174255.6345702088,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "VA",
+     "rule_acres": 393680.1166343932,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "ND",
+     "rule_acres": 266082.2472553473,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "NH",
+     "rule_acres": 234680.01047485706,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "WV",
+     "rule_acres": 201705.48638960396,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "NC",
+     "rule_acres": 172415.26452163083,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "AR",
+     "rule_acres": 95016.40970742605,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "TN",
+     "rule_acres": 84880.38640485927,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "SD",
+     "rule_acres": 79595.3005940649,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "WI",
+     "rule_acres": 68985.922300121,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "GA",
+     "rule_acres": 63351.57754831096,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "MN",
+     "rule_acres": 62079.57796195144,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "FL",
+     "rule_acres": 50482.67043843774,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "MO",
+     "rule_acres": 25453.095208479812,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "VT",
+     "rule_acres": 25096.064959380616,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "PA",
+     "rule_acres": 24865.862483929945,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "PR",
+     "rule_acres": 23733.91086251982,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "MI",
+     "rule_acres": 16123.587914820286,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "OK",
+     "rule_acres": 13333.420364030302,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "AL",
+     "rule_acres": 12713.286303639836,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "IL",
+     "rule_acres": 10672.940808180107,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "IN",
+     "rule_acres": 8435.148705920217,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "SC",
+     "rule_acres": 7597.688438840013,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "LA",
+     "rule_acres": 7152.340184210028,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "ME",
+     "rule_acres": 5988.29485214,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "TX",
+     "rule_acres": 4092.622267199993,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "KY",
+     "rule_acres": 2835.1254913699936,
+     "idco_acres": 0
+    },
+    {
+     "id": "area",
+     "state": "MS",
+     "rule_acres": 2620.2488837599863,
+     "idco_acres": 0
+    }
+   ]
+  },
+  "hazard": {
+   "hazard": [
+    {
+     "id": "area",
+     "hv_pae_acres": 11582325.983400686,
+     "hv_rule_acres": 12524337.496722415,
+     "hv_all_acres": 17249707.15032783,
+     "share_pae_noak": 0.42277229764405383,
+     "share_pae_all": 0.28981904882644305,
+     "share_rule_noak": 0.4185616892238072,
+     "share_rule_all": 0.28018023904297945,
+     "share_all_noak": 0.3952636672518,
+     "share_all_all": 0.2952721224013263
+    }
+   ],
+   "classes": [
+    {
+     "id": "area",
+     "label": "Very high",
+     "ord": 1,
+     "acres": 4726446.865052945,
+     "share": 0.1725224107570893
+    },
+    {
+     "id": "area",
+     "label": "High",
+     "ord": 2,
+     "acres": 6855879.11834513,
+     "share": 0.25024988688682537
+    },
+    {
+     "id": "area",
+     "label": "Moderate",
+     "ord": 3,
+     "acres": 5648273.405084892,
+     "share": 0.20617046425835223
+    },
+    {
+     "id": "area",
+     "label": "Low",
+     "ord": 4,
+     "acres": 5150411.713578447,
+     "share": 0.18799776461850723
+    },
+    {
+     "id": "area",
+     "label": "Very low",
+     "ord": 5,
+     "acres": 3859972.410189898,
+     "share": 0.1408947915157307
+    },
+    {
+     "id": "area",
+     "label": "Non-burnable",
+     "ord": 6,
+     "acres": 1097299.1932156947,
+     "share": 0.040053068941728213
+    },
+    {
+     "id": "area",
+     "label": "Water",
+     "ord": 7,
+     "acres": 46690.87264644313,
+     "share": 0.0017042869917519687
+    },
+    {
+     "id": "area",
+     "label": "No WHP data",
+     "ord": 8,
+     "acres": 11159.157985158214,
+     "share": 0.00040732603001497034
+    }
+   ]
+  },
+  "roads": {
+   "roads": [
+    {
+     "id": "area",
+     "stratum": "union-deis",
+     "label": "Forest Service + Census roads (closest to the DEIS road set)",
+     "ord": 1,
+     "pae_half_acres": 13831768.658551626,
+     "pae_half_share": 0.34610578582869966,
+     "rule_half_acres": 14689460.232997255,
+     "rule_half_share": 0.3286159032820754,
+     "pae_mile_share": 0.5635239473030136,
+     "rule_mile_acres": 24109030.838433646,
+     "rule_mile_share": 0.5393398273702766
+    },
+    {
+     "id": "area",
+     "stratum": "tiger-drivable",
+     "label": "Census TIGER roads, drivable classes",
+     "ord": 2,
+     "pae_half_acres": 11590853.594448145,
+     "pae_half_share": 0.29003243119249505,
+     "rule_half_acres": 12363448.082588634,
+     "rule_half_share": 0.27658100399186164,
+     "pae_mile_share": 0.5031809922130421,
+     "rule_mile_acres": 21583968.09409606,
+     "rule_mile_share": 0.4828519945014781
+    },
+    {
+     "id": "area",
+     "stratum": "roadcore-all",
+     "label": "Forest Service roads, all maintenance levels",
+     "ord": 3,
+     "pae_half_acres": 9954033.255353648,
+     "pae_half_share": 0.2490750522984772,
+     "rule_half_acres": 10419930.378104758,
+     "rule_half_share": 0.23310283557223418,
+     "pae_mile_share": 0.4578066959640713,
+     "rule_mile_acres": 19330829.41640297,
+     "rule_mile_share": 0.43244733769001265
+    },
+    {
+     "id": "area",
+     "stratum": "roadcore-ml2to5",
+     "label": "Forest Service roads, closed level-1 roads left out",
+     "ord": 4,
+     "pae_half_acres": 8465575.142688328,
+     "pae_half_share": 0.21183007101847087,
+     "rule_half_acres": 8869071.091472227,
+     "rule_half_share": 0.19840877484729788,
+     "pae_mile_share": 0.4073727932602916,
+     "rule_mile_acres": 17220948.892830838,
+     "rule_mile_share": 0.3852474894264632
+    }
+   ],
+   "distance": [
+    {
+     "id": "area",
+     "label": "100 m",
+     "d_m": 100,
+     "deis_share": 0.04024296579577919,
+     "open_fs_share": 0.01918667484106487
+    },
+    {
+     "id": "area",
+     "label": "200 m",
+     "d_m": 200,
+     "deis_share": 0.08458937147537589,
+     "open_fs_share": 0.043196684547879706
+    },
+    {
+     "id": "area",
+     "label": "400 m",
+     "d_m": 400,
+     "deis_share": 0.1757258377030919,
+     "open_fs_share": 0.09679425228756088
+    },
+    {
+     "id": "area",
+     "label": "0.5 mile",
+     "d_m": 804.672,
+     "deis_share": 0.34610578582868656,
+     "open_fs_share": 0.2118300710184629
+    },
+    {
+     "id": "area",
+     "label": "1 km",
+     "d_m": 1000,
+     "deis_share": 0.4138674092938657,
+     "open_fs_share": 0.26515664712058307
+    },
+    {
+     "id": "area",
+     "label": "1 mile",
+     "d_m": 1609.344,
+     "deis_share": 0.5635239473029925,
+     "open_fs_share": 0.4073727932602762
+    }
+   ]
+  },
+  "treatments": {
+   "treatments": [
+    {
+     "id": "area",
+     "code_set": "primary",
+     "label": "Primary fuels reduction only",
+     "ord": 1,
+     "footprint_acres": 445000.8811783183,
+     "summed_acres": 945723.4264082173,
+     "footprint_share": 0.011135045956647428,
+     "summed_share": 0.023664388680421013
+    },
+    {
+     "id": "area",
+     "code_set": "fuels",
+     "label": "Primary and secondary fuels reduction",
+     "ord": 2,
+     "footprint_acres": 1518919.5663150365,
+     "summed_acres": 2444851.3506150832,
+     "footprint_share": 0.03800720378482022,
+     "summed_share": 0.06117635559324123
+    },
+    {
+     "id": "area",
+     "code_set": "fuels_wf",
+     "label": "Fuels reduction plus wildfire recorded in FACTS",
+     "ord": 3,
+     "footprint_acres": 1848664.0845593384,
+     "summed_acres": 2880916.1086133253,
+     "footprint_share": 0.04625824444541513,
+     "summed_share": 0.07208779717854238
+    },
+    {
+     "id": "area",
+     "code_set": "all",
+     "label": "Every completed FACTS activity",
+     "ord": 4,
+     "footprint_acres": 3356747.883462274,
+     "summed_acres": 7834947.950738978,
+     "footprint_share": 0.08399430996239687,
+     "summed_share": 0.19605018594212575
+    }
+   ]
+  },
+  "structures": {
+   "structures": [
+    {
+     "id": "area",
+     "side": "inside",
+     "label": "Inventoried roadless areas",
+     "ord": 1,
+     "buildings": 7879.6710223623495,
+     "buildings_per_100km2": 4.468496837052192,
+     "wui_share": 0.0006139092637662063,
+     "wui_pct": 0.06139092637662063
+    },
+    {
+     "id": "area",
+     "side": "outside",
+     "label": "Other Forest Service land, same regions",
+     "ord": 2,
+     "buildings": 108669.27684064784,
+     "buildings_per_100km2": 21.065637907866375,
+     "wui_share": 0.0029359450940505834,
+     "wui_pct": 0.2935945094050583
+    }
+   ]
+  },
+  "rule-treatments": {
+   "rule_treatments": [
+    {
+     "id": "area",
+     "side": "inside",
+     "label": "Inventoried roadless areas",
+     "ord": 1,
+     "primary_share": 0.009553543437686265,
+     "fuels_share": 0.037344263877696515
+    },
+    {
+     "id": "area",
+     "side": "outside",
+     "label": "Other Forest Service land, same regions",
+     "ord": 2,
+     "primary_share": 0.056873738969157976,
+     "fuels_share": 0.10892747859300222
+    }
+   ]
+  },
+  "ignitions": {
+   "ignitions": [
+    {
+     "id": "area",
+     "side": "inside",
+     "label": "Inventoried roadless areas",
+     "ord": 1,
+     "ignitions": 36230,
+     "human_rate": 1.0503225355257078,
+     "natural_rate": 3.524118651740648,
+     "other_rate": 0.08095218954993832,
+     "human_share": 0.2256141319348606
+    },
+    {
+     "id": "area",
+     "side": "outside",
+     "label": "Other Forest Service land, same regions",
+     "ord": 2,
+     "ignitions": 204995,
+     "human_rate": 5.335934828294638,
+     "natural_rate": 5.775732516769267,
+     "other_rate": 0.25018862832696603,
+     "human_share": 0.4696358447767019
+    }
+   ]
+  },
+  "condition": {
+   "condition": [
+    {
+     "id": "area",
+     "side": "inside",
+     "label": "Inventoried roadless areas",
+     "ord": 1,
+     "low_share": 0.3390484970826596,
+     "moderate_share": 0.5394253266734228,
+     "high_share": 0.12152617624391761
+    },
+    {
+     "id": "area",
+     "side": "outside",
+     "label": "Other Forest Service land, same regions",
+     "ord": 2,
+     "low_share": 0.2593761487846741,
+     "moderate_share": 0.54769403942728,
+     "high_share": 0.19292981178804583
+    }
+   ]
+  }
+ }
+}
