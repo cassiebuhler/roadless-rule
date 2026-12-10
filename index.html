@@ -24,6 +24,30 @@
             text-align: center;
         }
         #map.maplibregl-map #boot-status { display: none; }
+
+        /* Map attribution: collapsed to the "i" button by default so it does
+           not sit under the legend. MapLibre only collapses it on maps
+           <= 640px wide; on wider maps the control has no .maplibregl-compact
+           class and its click toggle does nothing, so it opens on hover or
+           keyboard focus instead. Narrow maps keep MapLibre's own behaviour. */
+        .maplibregl-ctrl.maplibregl-ctrl-attrib:not(.maplibregl-compact):not(.maplibregl-attrib-empty) {
+            position: relative;
+            box-sizing: content-box;
+            min-height: 20px;
+            margin: 10px;
+            padding: 2px 24px 2px 0;
+            border-radius: 12px;
+            background-color: #fff;
+        }
+        .maplibregl-ctrl-attrib:not(.maplibregl-compact) .maplibregl-ctrl-attrib-button {
+            display: block;
+        }
+        .maplibregl-ctrl-attrib:not(.maplibregl-compact):not(:hover):not(:focus-within) .maplibregl-ctrl-attrib-inner {
+            display: none;
+        }
+        .maplibregl-ctrl.maplibregl-ctrl-attrib:not(.maplibregl-compact):is(:hover, :focus-within) {
+            padding: 2px 28px 2px 8px;
+        }
     </style>
 </head>
 
