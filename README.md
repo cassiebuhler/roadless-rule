@@ -11,8 +11,8 @@ questions by running SQL over the same data.
 The proposed rule was published on 2026-08-20 and its comment period closed on 2026-10-06 (extended
 by 91 FR 57841). As of 2026-12-10 no final rule has been published.
 
-- Live app: <https://roadless-rule.nrp-nautilus.io>
-- Explorer (no LLM): <https://roadless-rule.nrp-nautilus.io/explorer/>, see [explorer/README.md](explorer/README.md)
+- Live app (Data Explorer: map and AI): <https://roadless-rule.nrp-nautilus.io>
+- Dashboard (no LLM): <https://roadless-rule.nrp-nautilus.io/dashboard/>, see [dashboard/README.md](dashboard/README.md)
 - Data sources, coverage and licenses: [DATA-SOURCES.md](DATA-SOURCES.md)
 - GLEN documentation: <https://schmidtdse.github.io/glen/>
 
@@ -26,7 +26,7 @@ by 91 FR 57841). As of 2026-12-10 no final rule has been published.
 | `docs.html` | About page, served at `/docs.html` |
 | `DATA-SOURCES.md` | Publisher, coverage, vintage and license for every layer |
 | `AGENTS.md` | Configuration notes for AI coding tools |
-| `explorer/` | The no-LLM explorer (glen-charts): the proposal's figures recomputed, and context charts |
+| `dashboard/` | The no-LLM dashboard (glen-charts): the proposal's figures recomputed, and context charts |
 | `k8s/` | Kubernetes deployment |
 
 The repository holds configuration only; the map, agent and query tools come from GLEN, and the

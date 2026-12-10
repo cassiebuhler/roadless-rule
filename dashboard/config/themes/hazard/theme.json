@@ -1,0 +1,120 @@
+{
+    "label": "Claim: >40% high wildfire hazard",
+    "color": "#9a5b13",
+    "blurb": "USDA: \"More than 40% of inventoried roadless areas … have high or very high wildfire hazard potential.\" The same map gives 28% to 42%, depending on the base and on Alaska.",
+    "method": "Wildfire Hazard Potential 2023 (Dillon, 270 m), the edition the DEIS used, classes 4 (High) and 5 (Very High), CONUS, on total acres with non-burnable land in the denominator, as in DEIS Table 22. Each res-10 cell takes the class of its res-9 parent. WHP's Alaska classes use different breaks and cannot be pooled with CONUS; on Forest Service land in Alaska no acres are High or Very High, so Alaska enters denominators only. The DEIS's \">40%\" excludes Alaska (WHP 'Not Available' in Table 22); including it, the same numerator is 28.7%. WHP is hazard, not risk to people or structures; see Context: buildings and the WUI.",
+    "queries": {
+        "hazard": {
+            "file": "hazard.sql",
+            "all": "hazard-all.sql"
+        },
+        "classes": {
+            "file": "classes.sql",
+            "all": "classes-all.sql"
+        }
+    },
+    "headlines": [
+        {
+            "query": "hazard",
+            "field": "share_pae_noak",
+            "label": "High or very high, PAE without Alaska",
+            "format": "pct",
+            "reference": "hazard.share_pae_noak",
+            "note": "The base behind \"more than 40%\" (DEIS Table 22)"
+        },
+        {
+            "query": "hazard",
+            "field": "share_pae_all",
+            "label": "High or very high, PAE with Alaska",
+            "format": "pct",
+            "reference": "hazard.share_pae_all",
+            "note": "Same numerator, Alaska added to the base"
+        },
+        {
+            "query": "hazard",
+            "field": "hv_pae_acres",
+            "label": "High or very high hazard in the PAE, acres",
+            "format": "int",
+            "compare": false,
+            "reference": "hazard.hv_acres"
+        }
+    ],
+    "charts": [
+        {
+            "type": "bar",
+            "title": "One hazard map, six bases",
+            "subtitle": "Share of each base in WHP High or Very High",
+            "format": "pct",
+            "category": "__label",
+            "label_width": 230,
+            "label_lines": 2,
+            "series": [
+                {
+                    "field": "share",
+                    "label": "High or very high",
+                    "color": "#9a5b13"
+                }
+            ],
+            "pivot": [
+                {
+                    "label": "PAE, without Alaska (USDA's >40%)",
+                    "query": "hazard",
+                    "fields": {
+                        "share": "share_pae_noak"
+                    }
+                },
+                {
+                    "label": "PAE, with Alaska",
+                    "query": "hazard",
+                    "fields": {
+                        "share": "share_pae_all"
+                    }
+                },
+                {
+                    "label": "Rule-affected, without Alaska",
+                    "query": "hazard",
+                    "fields": {
+                        "share": "share_rule_noak"
+                    }
+                },
+                {
+                    "label": "Rule-affected, with Alaska",
+                    "query": "hazard",
+                    "fields": {
+                        "share": "share_rule_all"
+                    }
+                },
+                {
+                    "label": "All roadless areas, without Alaska",
+                    "query": "hazard",
+                    "fields": {
+                        "share": "share_all_noak"
+                    }
+                },
+                {
+                    "label": "All roadless areas, with Alaska",
+                    "query": "hazard",
+                    "fields": {
+                        "share": "share_all_all"
+                    }
+                }
+            ],
+            "wide": true
+        },
+        {
+            "type": "bar",
+            "title": "Every hazard class, PAE without Alaska",
+            "subtitle": "Non-burnable land stays in the base, as in the DEIS",
+            "query": "classes",
+            "category": "label",
+            "format": "pct",
+            "series": [
+                {
+                    "field": "share",
+                    "label": "Share of the PAE outside Alaska",
+                    "color": "#9a5b13"
+                }
+            ]
+        }
+    ]
+}

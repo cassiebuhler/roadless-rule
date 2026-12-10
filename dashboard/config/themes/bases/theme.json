@@ -1,0 +1,131 @@
+{
+    "label": "The acreage bases",
+    "color": "#2f7d4f",
+    "blurb": "Each percentage in the proposal uses one of four acreage bases. They differ by 18 million acres.",
+    "method": "Each roadless polygon's published ACRES is spread evenly over its H3 resolution-10 cells, so any set of cells adds up to published acres (all polygons: 58,419,694). Rule-affected: outside Idaho and Colorado, which have their own state rules. On NFS land: cells on Forest Service surface ownership. PAE: those cells less PAD-US 4.1 wilderness, wilderness study areas and wild and scenic rivers, rebuilding DEIS Vol I Table 12; it comes to 39.96M acres against the DEIS's 40,049,537 (−0.2%). USDA figures appear on the all-roadless-areas view.",
+    "queries": {
+        "bases": {
+            "file": "bases.sql",
+            "all": "bases-all.sql"
+        },
+        "states": {
+            "file": "states.sql",
+            "all": "states-all.sql"
+        }
+    },
+    "headlines": [
+        {
+            "query": "bases",
+            "field": "all_acres",
+            "label": "Inventoried roadless area, acres",
+            "format": "int",
+            "compare": false,
+            "reference": "bases.all",
+            "note": "All roadless areas, Idaho and Colorado included"
+        },
+        {
+            "query": "bases",
+            "field": "rule_acres",
+            "label": "Rule-affected (outside ID and CO), acres",
+            "format": "int",
+            "compare": false,
+            "reference": "bases.rule",
+            "detail_field": "idco_acres",
+            "detail_format": "int",
+            "detail_template": "{} acres in Idaho and Colorado, under state rules"
+        },
+        {
+            "query": "bases",
+            "field": "pae_acres",
+            "label": "Potentially affected environment (PAE), acres",
+            "format": "int",
+            "compare": false,
+            "reference": "bases.pae",
+            "note": "The DEIS base for most of its percentages"
+        },
+        {
+            "query": "bases",
+            "field": "west10_share_rule",
+            "label": "In the 10 Western states USDA named",
+            "format": "pct",
+            "compare": false,
+            "reference": "bases.west10",
+            "detail_field": "west10_share_all",
+            "detail_format": "pct",
+            "detail_template": "{} of all roadless acres, Idaho and Colorado included",
+            "note": "USDA: \"more than 95%.\" Share of rule-affected acres; Alaska is a third."
+        }
+    ],
+    "charts": [
+        {
+            "type": "bar",
+            "title": "From 58 to 40 million acres",
+            "subtitle": "Each step removes land the proposal would not affect",
+            "format": "acres",
+            "category": "__label",
+            "label_width": 230,
+            "label_lines": 2,
+            "series": [
+                {
+                    "field": "acres",
+                    "label": "Acres",
+                    "color": "#2f7d4f"
+                }
+            ],
+            "pivot": [
+                {
+                    "label": "All inventoried roadless areas",
+                    "query": "bases",
+                    "fields": {
+                        "acres": "all_acres"
+                    }
+                },
+                {
+                    "label": "Outside Idaho and Colorado (rule-affected)",
+                    "query": "bases",
+                    "fields": {
+                        "acres": "rule_acres"
+                    }
+                },
+                {
+                    "label": "… on Forest Service land",
+                    "query": "bases",
+                    "fields": {
+                        "acres": "nfs_acres"
+                    }
+                },
+                {
+                    "label": "… less wilderness, study areas, wild rivers (PAE)",
+                    "query": "bases",
+                    "fields": {
+                        "acres": "pae_acres"
+                    }
+                }
+            ],
+            "wide": true
+        },
+        {
+            "type": "bar",
+            "title": "Roadless acres by state",
+            "subtitle": "Idaho and Colorado have state rules and are outside the proposal",
+            "query": "states",
+            "category": "state",
+            "format": "acres",
+            "stacked": true,
+            "sort": "desc",
+            "limit": 15,
+            "series": [
+                {
+                    "field": "rule_acres",
+                    "label": "Rule-affected",
+                    "color": "#2f7d4f"
+                },
+                {
+                    "field": "idco_acres",
+                    "label": "Idaho and Colorado",
+                    "color": "#7f8fa6"
+                }
+            ]
+        }
+    ]
+}

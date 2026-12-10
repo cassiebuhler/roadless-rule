@@ -76,7 +76,14 @@
     },
     "header": {
         "brand": null,
-        "institution": []
+        "institution": [],
+        "nav": [
+            {"label": "About", "href": "/docs.html", "icon": "info"},
+            {"label": "Data", "href": "#data", "external": false, "icon": "database"},
+            {"label": "Dashboard", "href": "/dashboard/", "variant": "chart"},
+            {"label": "Proposed rule", "href": "https://www.federalregister.gov/documents/2026/08/20/2026-16965/special-areas-roadless-area-conservation", "variant": "doc"},
+            {"label": "GitHub", "href": "https://github.com/cassiebuhler/roadless-rule", "icon": "github"}
+        ]
     },
     "collections": [
         {
