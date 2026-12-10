@@ -1,0 +1,163 @@
+{
+    "id": "roadless-dashboard",
+    "title": "Roadless Rule Dashboard",
+    "mcp_url": "/api/mcp",
+    "view": {
+        "center": [
+            -118,
+            50
+        ],
+        "zoom": 2.3
+    },
+    "project_url": "https://github.com/cassiebuhler/roadless-rule/tree/main/dashboard",
+    "format": {
+        "pct_decimals": 1
+    },
+    "controls": {
+        "collapse": "auto"
+    },
+    "labels": {
+        "area": "Area",
+        "sections": "Sections",
+        "place_hint": "Search, or click a roadless area on the map"
+    },
+    "intro": "<p>USDA has proposed rescinding the 2001 Roadless Rule (91 FR 53827). The comment period closed 2026-10-06; the 2001 rule remains in force.</p><p><b>Claims</b> sections recompute the figures USDA cited and show how each changes with the base, Alaska, and which roads or treatments count. <b>Context</b> sections compare roadless areas with other Forest Service land.</p><p>Pick a region, state or national forest. Every number comes from fixed SQL, shown under <i>Method &amp; SQL</i>. For open-ended questions, use the <a href=\"/\">Data Explorer</a>.</p>",
+    "statewide": {
+        "id": "all",
+        "label": "All roadless areas",
+        "kind_label": "National",
+        "description": "All 58.4 million acres of inventoried roadless area (USFS 2001)",
+        "aoi": "SELECT DISTINCT h0, h8 FROM read_parquet('s3://public-usfs/roadless-areas-2001/hex/h0=*/data_0.parquet')",
+        "aoi10": "SELECT DISTINCT h0, h8, h10 FROM read_parquet('s3://public-usfs/roadless-areas-2001/hex/h0=*/data_0.parquet')"
+    },
+    "reference": {
+        "values": "data/agency.json",
+        "label": "USDA",
+        "chart_label": "USDA",
+        "title": "USDA's published figure (press release, 91 FR 53827, DEIS or Economic Analysis)",
+        "citation": "USDA Forest Service (2026). Special Areas; Roadless Area Conservation. Proposed rule, 91 FR 53827, and Draft Environmental Impact Statement, docket FS-2025-0001.",
+        "url": "https://www.federalregister.gov/documents/2026/08/20/2026-16965/special-areas-roadless-area-conservation"
+    },
+    "overview": "bases",
+    "themes": [
+        "hazard",
+        "roads",
+        "treatments",
+        "structures",
+        "rule-treatments",
+        "ignitions",
+        "condition"
+    ],
+    "boundary_style": {
+        "fill": "#1f3a2b",
+        "opacity": 0.0,
+        "hover_opacity": 0.25,
+        "line": "#1f3a2b",
+        "line_opacity": 0.35,
+        "selected": "#c2410c",
+        "selected_width": 1.6
+    },
+    "jurisdictions": [
+        {
+            "id": "region",
+            "label": "Forest Service regions",
+            "singular": "Forest Service region",
+            "peer_label": "Forest Service regions",
+            "description": "The nine Forest Service regions with roadless areas",
+            "aoi": "SELECT DISTINCT h0, h8 FROM read_parquet('s3://public-usfs/roadless-areas-2001/hex/h0=*/data_0.parquet') WHERE CAST(REGION AS VARCHAR) = '{{ID}}'",
+            "aoi10": "SELECT DISTINCT h0, h8, h10 FROM read_parquet('s3://public-usfs/roadless-areas-2001/hex/h0=*/data_0.parquet') WHERE CAST(REGION AS VARCHAR) = '{{ID}}'",
+            "list": "SELECT CAST(REGION AS VARCHAR) AS id, 'Region ' || REGION || ' · ' || CASE REGION WHEN 1 THEN 'Northern' WHEN 2 THEN 'Rocky Mountain' WHEN 3 THEN 'Southwestern' WHEN 4 THEN 'Intermountain' WHEN 5 THEN 'Pacific Southwest' WHEN 6 THEN 'Pacific Northwest' WHEN 8 THEN 'Southern' WHEN 9 THEN 'Eastern' WHEN 10 THEN 'Alaska' END AS name, MIN(ST_XMin(geom)) AS xmin, MIN(ST_YMin(geom)) AS ymin, MAX(ST_XMax(geom)) AS xmax, MAX(ST_YMax(geom)) AS ymax FROM read_parquet('s3://public-usfs/roadless-areas-2001.parquet') WHERE STATE <> 'PR' GROUP BY REGION ORDER BY REGION",
+            "boundary": {
+                "url": "https://s3-west.nrp-nautilus.io/public-usfs/roadless-areas-2001.pmtiles",
+                "source_layer": "roadless-areas-2001",
+                "id_prop": "REGION",
+                "name_prop": "FOREST"
+            }
+        },
+        {
+            "id": "usstate",
+            "label": "States",
+            "singular": "State",
+            "peer_label": "states with roadless areas",
+            "description": "The 38 states and Puerto Rico with roadless areas",
+            "aoi": "SELECT DISTINCT h0, h8 FROM read_parquet('s3://public-usfs/roadless-areas-2001/hex/h0=*/data_0.parquet') WHERE STATE = '{{ID}}'",
+            "aoi10": "SELECT DISTINCT h0, h8, h10 FROM read_parquet('s3://public-usfs/roadless-areas-2001/hex/h0=*/data_0.parquet') WHERE STATE = '{{ID}}'",
+            "list": "SELECT r.STATE AS id, COALESCE(n.name, r.STATE) AS name, MIN(ST_XMin(geom)) AS xmin, MIN(ST_YMin(geom)) AS ymin, MAX(ST_XMax(geom)) AS xmax, MAX(ST_YMax(geom)) AS ymax FROM read_parquet('s3://public-usfs/roadless-areas-2001.parquet') r LEFT JOIN (VALUES ('AK','Alaska'),('AL','Alabama'),('AR','Arkansas'),('AZ','Arizona'),('CA','California'),('CO','Colorado (state rule)'),('FL','Florida'),('GA','Georgia'),('ID','Idaho (state rule)'),('IL','Illinois'),('IN','Indiana'),('KY','Kentucky'),('LA','Louisiana'),('ME','Maine'),('MI','Michigan'),('MN','Minnesota'),('MO','Missouri'),('MS','Mississippi'),('MT','Montana'),('NC','North Carolina'),('ND','North Dakota'),('NH','New Hampshire'),('NM','New Mexico'),('NV','Nevada'),('OK','Oklahoma'),('OR','Oregon'),('PA','Pennsylvania'),('PR','Puerto Rico'),('SC','South Carolina'),('SD','South Dakota'),('TN','Tennessee'),('TX','Texas'),('UT','Utah'),('VA','Virginia'),('VT','Vermont'),('WA','Washington'),('WI','Wisconsin'),('WV','West Virginia'),('WY','Wyoming')) n(code, name) ON n.code = r.STATE GROUP BY r.STATE, n.name ORDER BY name",
+            "boundary": {
+                "url": "https://s3-west.nrp-nautilus.io/public-usfs/roadless-areas-2001.pmtiles",
+                "source_layer": "roadless-areas-2001",
+                "id_prop": "STATE",
+                "name_prop": "STATE"
+            }
+        },
+        {
+            "id": "forest",
+            "label": "National forests",
+            "singular": "National forest",
+            "peer_label": "national forests and grasslands",
+            "description": "The 122 national forests and grasslands with roadless areas",
+            "aoi": "SELECT DISTINCT h0, h8 FROM read_parquet('s3://public-usfs/roadless-areas-2001/hex/h0=*/data_0.parquet') WHERE replace(FOREST, '&', 'and') = '{{ID}}'",
+            "aoi10": "SELECT DISTINCT h0, h8, h10 FROM read_parquet('s3://public-usfs/roadless-areas-2001/hex/h0=*/data_0.parquet') WHERE replace(FOREST, '&', 'and') = '{{ID}}'",
+            "list": "SELECT replace(FOREST, '&', 'and') AS id, FOREST AS name, MIN(ST_XMin(geom)) AS xmin, MIN(ST_YMin(geom)) AS ymin, MAX(ST_XMax(geom)) AS xmax, MAX(ST_YMax(geom)) AS ymax FROM read_parquet('s3://public-usfs/roadless-areas-2001.parquet') GROUP BY FOREST ORDER BY FOREST",
+            "boundary": {
+                "url": "https://s3-west.nrp-nautilus.io/public-usfs/roadless-areas-2001.pmtiles",
+                "source_layer": "roadless-areas-2001",
+                "id_prop": "FOREST",
+                "name_prop": "FOREST"
+            }
+        }
+    ],
+    "report": {
+        "org": "UC Berkeley",
+        "citation": "{org}{app}: {title}. Report generated {date}. {url}"
+    },
+    "pages": [
+        {
+            "id": "about",
+            "label": "About",
+            "file": "config/about.html",
+            "full": true,
+            "sources": true
+        }
+    ],
+    "overlays": [
+        {
+            "id": "roadless",
+            "url": "https://s3-west.nrp-nautilus.io/public-usfs/roadless-areas-2001.pmtiles",
+            "source_layer": "roadless-areas-2001",
+            "type": "fill",
+            "paint": {
+                "fill-color": [
+                    "match",
+                    [
+                        "get",
+                        "STATE"
+                    ],
+                    [
+                        "ID",
+                        "CO"
+                    ],
+                    "#7f8fa6",
+                    "#2f7d4f"
+                ],
+                "fill-opacity": 0.55
+            },
+            "popup_title": "NAME",
+            "popup_fields": [
+                [
+                    "FOREST",
+                    "Forest"
+                ],
+                [
+                    "STATE",
+                    "State"
+                ],
+                [
+                    "ACRES",
+                    "Acres"
+                ]
+            ],
+            "legend": "<div class=\"lg-title\">Roadless areas · USFS 2001</div><div><i style=\"display:inline-block;width:10px;height:10px;background:#2f7d4f;margin-right:5px\"></i>Rule-affected</div><div><i style=\"display:inline-block;width:10px;height:10px;background:#7f8fa6;margin-right:5px\"></i>Idaho and Colorado (state rules)</div>"
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "label": "Context: buildings and the WUI",
+    "color": "#2a6f97",
+    "blurb": "Buildings and wildland-urban interface (WUI) in roadless areas and on other Forest Service land. Hazard describes how a fire would burn, not what it would reach.",
+    "method": "Buildings: Wildfire Risk to Communities 2nd edition Building Count (2022 footprints, all building uses), summed over H3 res-10 cells. WUI: SILVIS Lab 2020, census blocks flagged intermix or interface. This is not the HFRA WUI the DEIS used (9.8M acres, 24% of the PAE), which adds 1.5-mile buffers and evacuation routes, so the shares here are much smaller. CONUS only. Other Forest Service land: surface ownership outside every roadless area, in the same Forest Service regions. Rates use H3 cell area on both sides, so they compare the two but are not acreages.",
+    "queries": {
+        "structures": {
+            "file": "structures.sql",
+            "all": "structures-all.sql"
+        }
+    },
+    "headlines": [
+        {
+            "query": "structures",
+            "row": {
+                "side": "inside"
+            },
+            "field": "buildings_per_100km2",
+            "label": "Buildings per 100 km², roadless areas",
+            "format": "num1"
+        },
+        {
+            "query": "structures",
+            "row": {
+                "side": "outside"
+            },
+            "field": "buildings_per_100km2",
+            "label": "Buildings per 100 km², other Forest Service land",
+            "format": "num1"
+        },
+        {
+            "query": "structures",
+            "row": {
+                "side": "inside"
+            },
+            "field": "wui_pct",
+            "label": "% of roadless land in the WUI (SILVIS 2020)",
+            "format": "num2"
+        }
+    ],
+    "charts": [
+        {
+            "type": "bar",
+            "title": "Buildings per 100 km²",
+            "subtitle": "WRC building count, CONUS",
+            "query": "structures",
+            "category": "label",
+            "format": "num1",
+            "label_width": 200,
+            "label_lines": 2,
+            "series": [
+                {
+                    "field": "buildings_per_100km2",
+                    "label": "Buildings per 100 km²",
+                    "color": "#2a6f97"
+                }
+            ]
+        },
+        {
+            "type": "bar",
+            "title": "Percent of land in the wildland-urban interface",
+            "subtitle": "SILVIS 2020 intermix and interface, CONUS",
+            "query": "structures",
+            "category": "label",
+            "format": "num2",
+            "label_width": 200,
+            "label_lines": 2,
+            "series": [
+                {
+                    "field": "wui_pct",
+                    "label": "% of land in the WUI",
+                    "color": "#2a6f97"
+                }
+            ]
+        }
+    ]
+}

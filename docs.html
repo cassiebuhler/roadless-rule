@@ -33,12 +33,13 @@ footer { text-align:center; color:var(--soft); font-size:.88rem; border-top:1px 
 <header><div>
   <h1>Roadless Rule Rescission Data Explorer</h1>
   <p>A map and data assistant for the 2001 Roadless Area Conservation Rule and USDA&rsquo;s 2026 proposal to rescind it. The proposal is not law; the 2001 rule remains in force.</p>
-  <a href="/">&larr; Open the map</a> &middot; <a href="/explorer/">Open the explorer (charts, no AI)</a>
+  <a href="/">&larr; Open the map</a> &middot; <a href="/dashboard/">Open the Dashboard (charts, no AI)</a>
 </div></header>
 <main>
 
 <h2>About</h2>
 <p>The map reads cloud-native files (PMTiles, Cloud-Optimized GeoTIFF, GeoParquet) on the <a href="https://nrp.ai">National Research Platform</a>. The assistant answers questions by running <a href="https://duckdb.org">DuckDB</a> SQL over the same files, found through a <a href="https://stacspec.org">STAC</a> catalog, and every tool call is shown. The app is built on <a href="https://github.com/SchmidtDSE/glen">GLEN</a>; the configuration is in the <a href="https://github.com/cassiebuhler/roadless-rule">project repository</a>. The data are published government and academic datasets, converted in format but not modelled by the app.</p>
+<p>The <a href="/dashboard/">Dashboard</a> is a companion with no AI model. It recomputes the figures USDA cited for the proposal from the same data, shows how each changes with the choices behind it (acreage base, Alaska, which roads and treatments count), and compares roadless areas with other Forest Service land, for any region, state or national forest. Every number comes from fixed SQL shown on the page.</p>
 
 <div class="wrap"><table><tbody>
   <tr><td>Proposed rule</td><td><strong>91 FR 53827</strong> (2026-08-20), RIN <code>0596-AD66</code>, docket <a href="https://www.regulations.gov/docket/FS-2025-0001">FS-2025-0001</a></td></tr>

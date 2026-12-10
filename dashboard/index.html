@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadless Rule Dashboard</title>
+    <meta name="description" content="Recompute the figures USDA cited for rescinding the 2001 Roadless Rule, see how each changes with the choices behind it, and compare roadless areas with other Forest Service land, for any region, state or national forest.">
+    <link rel="icon" type="image/svg+xml" href="https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v4.12.1/app/assets/favicon.svg">
+
+    <!--
+        The dashboard is glen-charts (no build step), loaded from the CDN at a pinned tag.
+        To move to a newer release, change the tag in both glen-charts URLs below and
+        confirm jsDelivr serves it first. This folder holds configuration and SQL only.
+    -->
+    <script src="https://unpkg.com/maplibre-gl@5.22.0/dist/maplibre-gl.js"
+        integrity="sha384-U054LTKiMIJKEecR8PKFiUZdvkGWHjfPBnen5hSmR9TwfOfgZmKbskC8Rs9dCm/1"
+        crossorigin="anonymous"></script>
+    <link href="https://unpkg.com/maplibre-gl@5.22.0/dist/maplibre-gl.css" rel="stylesheet"
+        integrity="sha384-MGCxhspF/+ufueUgol3FDkiAYQbpSNRhBT0VWHJt64U8qIy9qlnXWx8LAbj6niPH"
+        crossorigin="anonymous" />
+    <script src="https://unpkg.com/pmtiles@3.0.7/dist/pmtiles.js"
+        integrity="sha384-MjejsnWXHmuz93aE35YWLh5AbS/6ceRB3Vb+ukOwqFzJRTpQ8vvbkLbNV7I0QK4f"
+        crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/SchmidtDSE/glen-charts@v0.27.1/core/style.css">
+    <style>
+        :root {
+            --primary: #2f7d4f;
+            --primary-strong: #1f5a37;
+            --primary-wash: rgba(47, 125, 79, 0.08);
+            --accent: #9a5b13;
+        }
+        .brand-mark { background: linear-gradient(135deg, #2f7d4f 0 50%, #9a5b13 50%); }
+    </style>
+</head>
+
+<body>
+    <header id="app-header">
+        <div class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <h1>Roadless Rule Dashboard</h1>
+            <span class="brand-sub">The 2026 rescission proposal's figures, recomputed</span>
+        </div>
+        <nav class="header-links">
+            <a href="https://www.federalregister.gov/documents/2026/08/20/2026-16965/special-areas-roadless-area-conservation" target="_blank" rel="noopener">Proposed rule</a>
+            <a href="https://www.fs.usda.gov/managing-land/planning/roadless" target="_blank" rel="noopener">USFS roadless page</a>
+            <a href="/" title="The map and AI assistant over the same data">Data Explorer (map &amp; AI)</a>
+            <a href="https://github.com/cassiebuhler/roadless-rule/tree/main/dashboard" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+    </header>
+
+    <main id="glen"></main>
+
+    <script type="module">
+        import { createExplorer } from 'https://cdn.jsdelivr.net/gh/SchmidtDSE/glen-charts@v0.27.1/core/explorer.js';
+        createExplorer();
+    </script>
+</body>
+
+</html>
