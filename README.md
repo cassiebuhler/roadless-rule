@@ -19,7 +19,7 @@ by 91 FR 57841). As of 2026-12-10 no final rule has been published.
 |---|---|
 | `layers-input.json` | Datasets, layer grouping, map view and LLM settings |
 | `system-prompt.md` | Instructions for the agent |
-| `index.html` | Page shell; loads GLEN v3.49.1 from CDN |
+| `index.html` | Page shell; loads GLEN v4.12.1 from CDN |
 | `docs.html` | About page, served at `/docs.html` |
 | `DATA-SOURCES.md` | Publisher, coverage, vintage and license for every layer |
 | `AGENTS.md` | Configuration notes for AI coding tools |

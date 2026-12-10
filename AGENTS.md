@@ -43,6 +43,8 @@ guidance. No column listings, S3 paths or hardcoded SQL.
   polygon tiles; it renders nothing. Use `layer_type` only for true line or point data.
 - **Filters**: use `["match", ["get", "COL"], [values], true, false]`. The legacy `["in", ...]`
   form is silently ignored.
+- **`legend_label` on a continuous raster is a unit**, printed after each end of the ramp. Keep it
+  to a word or two ("WHP index", "years"); put explanations in `DATA-SOURCES.md`.
 - **Raster legends cannot be overridden.** For COG layers GLEN builds the legend and colormap from
   STAC `classification:classes` and ignores `legend_classes`. Junk classes in the STAC will paint,
   and a large class list makes tile URLs too long for the tile server (this is why LANDFIRE EVT has
@@ -117,8 +119,9 @@ kubectl rollout status  -f k8s/deployment.yaml
   `kubectl apply`; otherwise nginx serves `index.html` for that URL with HTTP 200. Diagnose by
   response size, not status code.
 - `kubectl` needs `/home/jovyan/bin` on `PATH` (the credential plugin calls `kubectl` itself).
-- `index.html` pins a GLEN release tag in four places (three CSS files and `main.js`); bump all four
-  together, and confirm jsDelivr serves the new tag before merging to `main`.
+- The GLEN release tag appears in `index.html` (`core/main.js`) and in every plugin URL in
+  `layers-input.json`; bump them together, and confirm jsDelivr serves the new tag before merging
+  to `main`.
 - Namespace `schmidtdse`; host `roadless-rule.nrp-nautilus.io`.
 - The nginx sidecar proxies `/api/llm/` to `open-llm-proxy.schmidtdse.svc.cluster.local:8002` and
   `/api/mcp` and `/tiles/` to `duckdb-mcp.schmidtdse.svc.cluster.local:8000`, adding credentials
