@@ -1,15 +1,29 @@
 {
     "catalog": "https://s3-west.nrp-nautilus.io/public-data/stac/catalog.json",
     "titiler_url": "https://titiler.nrp-nautilus.io",
-    "mcp_url": "https://duckdb-mcp.nrp-nautilus.io/mcp",
+    "plugins": [
+        {
+            "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v4.12.1/core/plugins/mcp.js",
+            "options": {
+                "url": "https://duckdb-mcp.nrp-nautilus.io/mcp",
+                "prompt": "geospatial-analyst"
+            }
+        },
+        "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v4.12.1/core/plugins/hex.js",
+        "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v4.12.1/core/plugins/charts.js",
+        {
+            "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v4.12.1/core/plugins/geolocate.js",
+            "options": {
+                "button": true,
+                "agent_tool": true
+            }
+        }
+    ],
     "auto_approve": true,
+    "export": true,
     "geocoder": {
         "provider": "nominatim",
         "search_box": true
-    },
-    "geolocate": {
-        "button": true,
-        "agent_tool": true
     },
     "sidebar": {
         "enabled": true,
@@ -18,9 +32,6 @@
     "view": {
         "center": [-113.0, 44.0],
         "zoom": 4
-    },
-    "charts": {
-        "enabled": true
     },
     "llm": {
         "user_provided": true,
@@ -510,7 +521,7 @@
                     "default_style": {
                         "raster-opacity": 0.8
                     },
-                    "legend_label": "Western US only. First year (2002–2012) of a 10+ year grass/shrub run on land that was forest in 2001 (LCMAP 2001–2021). Blank is not converted or no data"
+                    "legend_label": "(year began)"
                 },
                 {
                     "id": "forest-to-grass-shrub-max-run-years-cog",
@@ -521,7 +532,7 @@
                     "default_style": {
                         "raster-opacity": 0.8
                     },
-                    "legend_label": "Western US only. Longest grass/shrub run after 2001, years (10–20). Blank is not converted or no data"
+                    "legend_label": "years"
                 }
             ]
         },
@@ -539,7 +550,7 @@
                     "visible": false,
                     "colormap": "magma",
                     "rescale": "0,1",
-                    "legend_label": "Human modification index (0 = none, 1 = fully modified)"
+                    "legend_label": "(index)"
                 }
             ]
         },
@@ -1087,7 +1098,7 @@
                     "default_style": {
                         "raster-opacity": 0.75
                     },
-                    "legend_label": "WHP index, CONUS scale (ramp saturates at 1,985 = the published Very High break)"
+                    "legend_label": "WHP index"
                 }
             ]
         },
@@ -1109,7 +1120,7 @@
                     "default_style": {
                         "raster-opacity": 0.75
                     },
-                    "legend_label": "WHP index, Alaska scale (ramp saturates at 8,912 = the published Very High break)"
+                    "legend_label": "WHP index"
                 }
             ]
         },
@@ -1131,7 +1142,7 @@
                     "default_style": {
                         "raster-opacity": 0.75
                     },
-                    "legend_label": "Expected annual loss to a home, were one to stand on each pixel (ramp saturates at 0.72 = the 95th percentile, the top published class break)"
+                    "legend_label": "expected loss"
                 }
             ]
         },
@@ -1153,7 +1164,7 @@
                     "default_style": {
                         "raster-opacity": 0.75
                     },
-                    "legend_label": "Expected annual loss to a home, were one to stand on each pixel (ramp saturates at 0.79 = the 95th percentile, the top published class break)"
+                    "legend_label": "expected loss"
                 }
             ]
         },
@@ -1175,7 +1186,7 @@
                     "default_style": {
                         "raster-opacity": 0.75
                     },
-                    "legend_label": "Modelled annual chance of burning, one national scale (ramp saturates at 0.02 = 2% a year). Landscape as of 2014; likelihood only, not what would be harmed"
+                    "legend_label": "chance a year"
                 }
             ]
         },
@@ -1197,7 +1208,7 @@
                     "default_style": {
                         "raster-opacity": 0.75
                     },
-                    "legend_label": "Modelled annual chance of burning, one national scale (ramp saturates at 0.02 = 2% a year). Landscape as of 2014; likelihood only, not what would be harmed"
+                    "legend_label": "chance a year"
                 }
             ]
         },

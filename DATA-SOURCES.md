@@ -101,7 +101,9 @@ FY2014, not only fuels treatments. TWIG includes 737,013 FACTS records, so never
 the TWIG layer shows completed records only (the data also hold planned work), and acres repeat
 where the same ground is treated again. Insect and disease survey flights under-sample remote and
 roadless terrain, so damage rates need the survey extent as the denominator, and polygons repeat
-across years. WRC burn probability reflects the 2014 landscape. SILVIS WUI is not the HFRA WUI used
+across years. WRC burn probability reflects the 2014 landscape. Map colour ramps saturate at the WHP Very High break
+(1,985 CONUS, 8,912 Alaska), the WRC risk 95th percentile (0.72 CONUS, 0.79 Alaska) and a 2% annual
+burn probability. SILVIS WUI is not the HFRA WUI used
 in the DEIS.
 
 **Forest Service land.** Only surface ownership (193,174,461 ac) is land the agency owns; the
