@@ -1,5 +1,7 @@
 # Roadless Rule Rescission Data Explorer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25070731.svg)](https://doi.org/10.5281/zenodo.25070731)
+
 A map application with an LLM agent, built on [GLEN](https://github.com/SchmidtDSE/glen), for
 examining the data behind USDA's 2026 proposal to rescind the 2001 Roadless Area Conservation Rule
 (36 CFR 294, subpart B; 91 FR 53827). The map displays public datasets on roadless areas, roads,
@@ -40,7 +42,9 @@ deployed app holds. Deployment notes for the Kubernetes cluster are in [AGENTS.m
 
 ## Citation, license and disclosure
 
-Cite this repository using [CITATION.cff](CITATION.cff). The code and documentation are released
+Cite this repository using [CITATION.cff](CITATION.cff) or its Zenodo DOI,
+[10.5281/zenodo.25070731](https://doi.org/10.5281/zenodo.25070731), which always resolves to the
+latest release. The code and documentation are released
 under the [Apache License 2.0](LICENSE); each dataset keeps its own license, listed in
 [DATA-SOURCES.md](DATA-SOURCES.md). Use of AI coding tools is described in
 [DISCLOSURE.md](DISCLOSURE.md).
