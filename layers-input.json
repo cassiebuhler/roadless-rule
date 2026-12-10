@@ -510,7 +510,7 @@
                     "default_style": {
                         "raster-opacity": 0.8
                     },
-                    "legend_label": "Western US. First year of a 10+ year grass/shrub run on land that was forest in 2001 (LCMAP)"
+                    "legend_label": "Western US only. First year (2002–2012) of a 10+ year grass/shrub run on land that was forest in 2001 (LCMAP 2001–2021). Blank is not converted or no data"
                 },
                 {
                     "id": "forest-to-grass-shrub-max-run-years-cog",
@@ -521,7 +521,7 @@
                     "default_style": {
                         "raster-opacity": 0.8
                     },
-                    "legend_label": "Western US. Longest grass/shrub run after 2001, years (10-20)"
+                    "legend_label": "Western US only. Longest grass/shrub run after 2001, years (10–20). Blank is not converted or no data"
                 }
             ]
         },
@@ -1158,6 +1158,50 @@
             ]
         },
         {
+            "collection_id": "wrc-2-bp-conus",
+            "collection_url": "https://s3-west.nrp-nautilus.io/public-fire/wrc-2-bp-conus/stac-collection.json",
+            "group": {
+                "name": "Fire risk & fuels",
+                "collapsed": true
+            },
+            "assets": [
+                {
+                    "id": "wrc-2-bp-conus-cog",
+                    "display_name": "Burn probability, CONUS · WRC 2024",
+                    "toggle_group": "Burn probability · WRC 2024",
+                    "visible": false,
+                    "colormap": "inferno",
+                    "rescale": "0,0.02",
+                    "default_style": {
+                        "raster-opacity": 0.75
+                    },
+                    "legend_label": "Modelled annual chance of burning, one national scale (ramp saturates at 0.02 = 2% a year). Landscape as of 2014; likelihood only, not what would be harmed"
+                }
+            ]
+        },
+        {
+            "collection_id": "wrc-2-bp-ak",
+            "collection_url": "https://s3-west.nrp-nautilus.io/public-fire/wrc-2-bp-ak/stac-collection.json",
+            "group": {
+                "name": "Fire risk & fuels",
+                "collapsed": true
+            },
+            "assets": [
+                {
+                    "id": "wrc-2-bp-ak-cog",
+                    "display_name": "Burn probability, Alaska · WRC 2024",
+                    "toggle_group": "Burn probability · WRC 2024",
+                    "visible": false,
+                    "colormap": "inferno",
+                    "rescale": "0,0.02",
+                    "default_style": {
+                        "raster-opacity": 0.75
+                    },
+                    "legend_label": "Modelled annual chance of burning, one national scale (ramp saturates at 0.02 = 2% a year). Landscape as of 2014; likelihood only, not what would be harmed"
+                }
+            ]
+        },
+        {
             "collection_id": "landfire-2024-vcc",
             "collection_url": "https://s3-west.nrp-nautilus.io/public-landfire/landfire-2024-vcc/stac-collection.json",
             "group": {
@@ -1174,6 +1218,88 @@
                     "default_style": {
                         "raster-opacity": 0.8
                     }
+                }
+            ]
+        },
+        {
+            "collection_id": "ids-damage-1997-2025",
+            "collection_url": "https://s3-west.nrp-nautilus.io/public-usfs/ids-damage-1997-2025/stac-collection.json",
+            "group": {
+                "name": "Fire risk & fuels",
+                "collapsed": true
+            },
+            "assets": [
+                {
+                    "id": "ids-damage-1997-2025-pmtiles",
+                    "display_name": "Insect & disease damage · USFS 1997–2025",
+                    "visible": false,
+                    "default_style": {
+                        "fill-color": [
+                            "match",
+                            [
+                                "get",
+                                "DAMAGE_TYPE"
+                            ],
+                            [
+                                "Mortality",
+                                "Mortality - Previously Undocumented",
+                                "Mortality and Crown Dieback"
+                            ],
+                            "#A50F15",
+                            [
+                                "Defoliation",
+                                "Defoliation < 50% of leaves defoliated",
+                                "Defoliation 50-75% of leaves defoliated",
+                                "Defoliation > 75% of leaves defoliated"
+                            ],
+                            "#E6AB02",
+                            [
+                                "Crown Dieback",
+                                "Topkill"
+                            ],
+                            "#E7298A",
+                            "Crown Discoloration",
+                            "#7570B3",
+                            "#BDBDBD"
+                        ],
+                        "fill-opacity": 0.6
+                    },
+                    "outline_style": {
+                        "line-color": "#4D4D4D",
+                        "line-width": 0.2,
+                        "line-opacity": 0.5
+                    },
+                    "legend_type": "categorical",
+                    "legend_classes": [
+                        {
+                            "label": "Tree mortality",
+                            "color": "#A50F15"
+                        },
+                        {
+                            "label": "Defoliation",
+                            "color": "#E6AB02"
+                        },
+                        {
+                            "label": "Crown dieback or topkill",
+                            "color": "#E7298A"
+                        },
+                        {
+                            "label": "Crown discoloration",
+                            "color": "#7570B3"
+                        },
+                        {
+                            "label": "Other",
+                            "color": "#BDBDBD"
+                        }
+                    ],
+                    "legend_label": "Aerial sketch-map survey; unsurveyed ground is not undamaged, and remote terrain is under-flown. Polygons repeat across years",
+                    "tooltip_fields": [
+                        "SURVEY_YEAR",
+                        "DAMAGE_TYPE",
+                        "DCA_COMMON_NAME",
+                        "HOST",
+                        "ACRES"
+                    ]
                 }
             ]
         },
@@ -1210,6 +1336,94 @@
                         }
                     ],
                     "tooltip_fields": ["ACTIVITY", "FISCAL_YEAR_COMPLETED", "GIS_ACRES", "ADMIN_FOREST", "NFPORS_CATEGORY"]
+                }
+            ]
+        },
+        {
+            "collection_id": "twig-treatment-index-2026-08",
+            "collection_url": "https://s3-west.nrp-nautilus.io/public-fire/twig-treatment-index-2026-08/stac-collection.json",
+            "group": {
+                "name": "Fire risk & fuels",
+                "collapsed": true
+            },
+            "assets": [
+                {
+                    "id": "twig-treatment-index-2026-08-pmtiles",
+                    "display_name": "Interagency treatments · TWIG 2026",
+                    "visible": false,
+                    "default_filter": [
+                        "match",
+                        [
+                            "get",
+                            "status"
+                        ],
+                        [
+                            "Completed"
+                        ],
+                        true,
+                        false
+                    ],
+                    "default_style": {
+                        "fill-color": [
+                            "match",
+                            [
+                                "get",
+                                "twig_category"
+                            ],
+                            "Planned Ignition",
+                            "#E6550D",
+                            "Unplanned Ignition",
+                            "#A50F15",
+                            "Mechanical",
+                            "#8C6D31",
+                            "Chemical",
+                            "#756BB1",
+                            "Biological",
+                            "#31A354",
+                            "#969696"
+                        ],
+                        "fill-opacity": 0.6
+                    },
+                    "outline_style": {
+                        "line-color": "#4D4D4D",
+                        "line-width": 0.2,
+                        "line-opacity": 0.5
+                    },
+                    "legend_type": "categorical",
+                    "legend_classes": [
+                        {
+                            "label": "Prescribed or pile burn",
+                            "color": "#E6550D"
+                        },
+                        {
+                            "label": "Wildfire managed for benefit",
+                            "color": "#A50F15"
+                        },
+                        {
+                            "label": "Mechanical (thinning etc.)",
+                            "color": "#8C6D31"
+                        },
+                        {
+                            "label": "Chemical",
+                            "color": "#756BB1"
+                        },
+                        {
+                            "label": "Biological (grazing etc.)",
+                            "color": "#31A354"
+                        },
+                        {
+                            "label": "Other",
+                            "color": "#969696"
+                        }
+                    ],
+                    "legend_label": "Completed only, all agencies. Includes the Forest Service FACTS records, so never add it to the FACTS layer; repeat entries on the same ground are separate polygons",
+                    "tooltip_fields": [
+                        "twig_category",
+                        "type",
+                        "agency",
+                        "treatment_date",
+                        "acres"
+                    ]
                 }
             ]
         },
